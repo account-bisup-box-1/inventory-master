@@ -2,5 +2,4 @@
 
 **Total Repositories:** 0
 
-| # | Repository Name | Description | Default Branch | Language | Stars | Forks | Issues | URL |
-|:--|-----------------|-------------|----------------|----------|------:|------:|-------:|----|
+*No repositories found in this organization.*
