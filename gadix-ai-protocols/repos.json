@@ -1,0 +1,50 @@
+[
+  {
+    "name": "_ai-conversation-history",
+    "full_name": "gadix-ai-protocols/_ai-conversation-history",
+    "description": "AI conversation history tracking protocol and templates",
+    "html_url": "https://github.com/gadix-ai-protocols/_ai-conversation-history",
+    "default_branch": "main",
+    "language": null,
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "archived": false,
+    "private": true,
+    "created_at": "2026-06-29T15:34:00Z",
+    "updated_at": "2026-06-29T15:36:59Z",
+    "pushed_at": "2026-06-29T15:35:58Z"
+  },
+  {
+    "name": "opensource-analysis-protocol",
+    "full_name": "gadix-ai-protocols/opensource-analysis-protocol",
+    "description": "OpenSource analysis framework and methodology",
+    "html_url": "https://github.com/gadix-ai-protocols/opensource-analysis-protocol",
+    "default_branch": "main",
+    "language": null,
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "archived": false,
+    "private": true,
+    "created_at": "2026-06-29T15:34:03Z",
+    "updated_at": "2026-06-29T15:36:28Z",
+    "pushed_at": "2026-06-29T15:36:11Z"
+  },
+  {
+    "name": "_documentation",
+    "full_name": "gadix-ai-protocols/_documentation",
+    "description": "Gadix AI Protocols mission and overview",
+    "html_url": "https://github.com/gadix-ai-protocols/_documentation",
+    "default_branch": "main",
+    "language": null,
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "archived": false,
+    "private": true,
+    "created_at": "2026-06-29T15:37:20Z",
+    "updated_at": "2026-06-29T15:37:34Z",
+    "pushed_at": "2026-06-29T15:37:28Z"
+  }
+]
