@@ -15,7 +15,9 @@
     "private": true,
     "created_at": "2026-07-09T01:23:35Z",
     "updated_at": "2026-07-10T20:53:25Z",
-    "pushed_at": "2026-07-09T01:24:37Z"
+    "pushed_at": "2026-07-09T01:24:37Z",
+    "documentation_status": "partial",
+    "documentation_path": "N/A - consolidated into _documentation"
   },
   {
     "id": 1294506348,
@@ -33,7 +35,9 @@
     "private": true,
     "created_at": "2026-07-09T01:32:33Z",
     "updated_at": "2026-07-10T20:53:26Z",
-    "pushed_at": "2026-07-09T01:32:50Z"
+    "pushed_at": "2026-07-09T01:32:50Z",
+    "documentation_status": "comprehensive",
+    "documentation_path": "https://github.com/gitops-intelligence/_documentation/tree/main/02-gh-repos-forking-tools"
   },
   {
     "id": 1294506376,
@@ -51,7 +55,9 @@
     "private": true,
     "created_at": "2026-07-09T01:32:34Z",
     "updated_at": "2026-07-10T20:53:26Z",
-    "pushed_at": "2026-07-09T01:32:58Z"
+    "pushed_at": "2026-07-09T01:32:58Z",
+    "documentation_status": "comprehensive",
+    "documentation_path": "https://github.com/gitops-intelligence/_documentation/tree/main/03-gh-repos-analysis-qa-tools"
   },
   {
     "id": 1294506401,
@@ -69,6 +75,28 @@
     "private": true,
     "created_at": "2026-07-09T01:32:36Z",
     "updated_at": "2026-07-10T20:53:27Z",
-    "pushed_at": "2026-07-09T01:33:06Z"
+    "pushed_at": "2026-07-09T01:33:06Z",
+    "documentation_status": "comprehensive",
+    "documentation_path": "https://github.com/gitops-intelligence/_documentation/tree/main/04-gh-repos-analysis-tools"
+  },
+  {
+    "id": 1294590001,
+    "node_id": "R_kgDOTSlpKA",
+    "name": "_documentation",
+    "full_name": "gitops-intelligence/_documentation",
+    "description": "Comprehensive documentation for all gitops-intelligence repositories - architecture, code status, gaps, plans",
+    "html_url": "https://github.com/gitops-intelligence/_documentation",
+    "default_branch": "main",
+    "language": "Markdown",
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "archived": false,
+    "private": false,
+    "created_at": "2026-07-10T20:30:00Z",
+    "updated_at": "2026-07-10T21:00:00Z",
+    "pushed_at": "2026-07-10T21:00:00Z",
+    "documentation_status": "comprehensive",
+    "documentation_path": "self (this is the documentation repository)"
   }
 ]
