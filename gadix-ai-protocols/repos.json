@@ -1,5 +1,7 @@
 [
   {
+    "id": 1284167996,
+    "node_id": "R_kgDOTIrZPA",
     "name": "_ai-conversation-history",
     "full_name": "gadix-ai-protocols/_ai-conversation-history",
     "description": "AI conversation history tracking protocol and templates",
@@ -16,6 +18,8 @@
     "pushed_at": "2026-06-29T15:35:58Z"
   },
   {
+    "id": 1284168016,
+    "node_id": "R_kgDOTIrZUA",
     "name": "opensource-analysis-protocol",
     "full_name": "gadix-ai-protocols/opensource-analysis-protocol",
     "description": "OpenSource analysis framework and methodology",
@@ -32,6 +36,8 @@
     "pushed_at": "2026-06-29T15:36:11Z"
   },
   {
+    "id": 1284171000,
+    "node_id": "R_kgDOTIrk-A",
     "name": "_documentation",
     "full_name": "gadix-ai-protocols/_documentation",
     "description": "Gadix AI Protocols mission and overview",

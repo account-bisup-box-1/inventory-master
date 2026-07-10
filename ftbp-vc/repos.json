@@ -1,5 +1,7 @@
 [
   {
+    "id": 1282492171,
+    "node_id": "R_kgDOTHFHCw",
     "name": "portfolio",
     "full_name": "ftbp-vc/portfolio",
     "description": null,
@@ -16,6 +18,8 @@
     "pushed_at": "2026-07-05T01:23:23Z"
   },
   {
+    "id": 1282569900,
+    "node_id": "R_kgDOTHJ2rA",
     "name": "documentation",
     "full_name": "ftbp-vc/documentation",
     "description": "Detailed documentation for ftbp-vc hosting account and portfolio",
@@ -32,6 +36,8 @@
     "pushed_at": "2026-07-05T01:23:23Z"
   },
   {
+    "id": 1287614544,
+    "node_id": "R_kgDOTL9wUA",
     "name": "ghost-forge",
     "full_name": "ftbp-vc/ghost-forge",
     "description": "A modular, GitHub-agnostic repository forking automation tool with rate limiting protection",
@@ -48,6 +54,8 @@
     "pushed_at": "2026-07-09T00:10:37Z"
   },
   {
+    "id": 1288337377,
+    "node_id": "R_kgDOTMp34Q",
     "name": "prima-atelier-showcase",
     "full_name": "ftbp-vc/prima-atelier-showcase",
     "description": "Premium glassmorphism template showcase gallery \u2014 vanilla JS/CSS/HTML with multi-theme filtering, scoring badges, and immersive detail modals",
@@ -64,6 +72,8 @@
     "pushed_at": "2026-07-05T01:23:23Z"
   },
   {
+    "id": 1288337400,
+    "node_id": "R_kgDOTMp3-A",
     "name": "nexus-manager",
     "full_name": "ftbp-vc/nexus-manager",
     "description": "Modular Python CLI pipeline for onboarding, validating, scoring, and manifesting generic web templates for marketplace delivery",
@@ -80,6 +90,8 @@
     "pushed_at": "2026-07-05T01:23:23Z"
   },
   {
+    "id": 1288353428,
+    "node_id": "R_kgDOTMq2lA",
     "name": "frontend-portal",
     "full_name": "ftbp-vc/frontend-portal",
     "description": "Central frontend portal aggregating and displaying FTBP services, products, and showcase galleries",
@@ -96,6 +108,8 @@
     "pushed_at": "2026-07-05T01:23:23Z"
   },
   {
+    "id": 1289322862,
+    "node_id": "R_kgDOTNmBbg",
     "name": "ftbp-portal-prototype",
     "full_name": "ftbp-vc/ftbp-portal-prototype",
     "description": "FTBP Portal Prototypes \u2014 modular OOP prototypes with shared index listing",
